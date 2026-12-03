@@ -1,0 +1,117 @@
+{
+    "target_column": "Loan_Status",
+    "classes": [
+        "N",
+        "Y"
+    ],
+    "positive_label_for_metrics": "Y",
+    "selected_model": "SVM",
+    "features": [
+        {
+            "name": "Gender",
+            "type": "category",
+            "options": [
+                "Female",
+                "Male"
+            ],
+            "default": "Female"
+        },
+        {
+            "name": "Married",
+            "type": "category",
+            "options": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "Dependents",
+            "type": "category",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "3+"
+            ],
+            "default": "0"
+        },
+        {
+            "name": "Education",
+            "type": "category",
+            "options": [
+                "Graduate",
+                "Not Graduate"
+            ],
+            "default": "Graduate"
+        },
+        {
+            "name": "Self_Employed",
+            "type": "category",
+            "options": [
+                "No",
+                "Yes"
+            ],
+            "default": "No"
+        },
+        {
+            "name": "ApplicantIncome",
+            "type": "number",
+            "default": 6099.5,
+            "min": 1500.0,
+            "max": 32816.0
+        },
+        {
+            "name": "CoapplicantIncome",
+            "type": "number",
+            "default": 700.0,
+            "min": 0.0,
+            "max": 33417.0
+        },
+        {
+            "name": "LoanAmount",
+            "type": "number",
+            "default": 191.0,
+            "min": 30.0,
+            "max": 700.0
+        },
+        {
+            "name": "Loan_Amount_Term",
+            "type": "number",
+            "default": 300.0,
+            "min": 120.0,
+            "max": 360.0
+        },
+        {
+            "name": "Credit_History",
+            "type": "number",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 1.0
+        },
+        {
+            "name": "Property_Area",
+            "type": "category",
+            "options": [
+                "Rural",
+                "Semiurban",
+                "Urban"
+            ],
+            "default": "Rural"
+        }
+    ],
+    "dataset_rows_after_cleaning": 600,
+    "feature_columns": [
+        "Gender",
+        "Married",
+        "Dependents",
+        "Education",
+        "Self_Employed",
+        "ApplicantIncome",
+        "CoapplicantIncome",
+        "LoanAmount",
+        "Loan_Amount_Term",
+        "Credit_History",
+        "Property_Area"
+    ]
+}
